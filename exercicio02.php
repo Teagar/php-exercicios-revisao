@@ -1,12 +1,4 @@
 <?php
-/**
- * EXERCÍCIO 02 - Soma dos números
- *
- * 1. Crie um array $numeros contendo cinco números.
- * 2. Crie calcularSoma($numeros).
- * 3. A função deve percorrer o array, somar os valores e retornar o total.
- * 4. Não use array_sum().
- * 5. Exiba os números em uma lista e o total usando <p>.
- */
+/** EXERCÍCIO 02 - Guarde nome, curso e cidade em strings e exiba um cartão de apresentação em três linhas usando concatenação. */
 
-// Escreva seu código aqui:
+// Escreva seu código aqui.

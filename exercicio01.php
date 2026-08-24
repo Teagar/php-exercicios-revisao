@@ -1,14 +1,4 @@
 <?php
-/**
- * EXERCÍCIO 01 - Apresentação pessoal
- *
- * 1. Crie um array associativo $pessoa com nome, idade e cidade.
- * 2. Crie exibirApresentacao($pessoa).
- * 3. A função deve percorrer o array e exibir os dados usando <p>.
- * 4. Exiba o título "Apresentação" usando <h1>.
- *
- * Exemplo de array:
- * $pessoa = ["Nome" => "Ana", "Idade" => 17, "Cidade" => "Recife"];
- */
+/** EXERCÍCIO 01 - Exiba "Olá, PHP!" e, na linha seguinte, "Primeiro programa no terminal." usando echo e PHP_EOL. */
 
-// Escreva seu código aqui:
+// Escreva seu código aqui.
